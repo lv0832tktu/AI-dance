@@ -1,0 +1,10 @@
+*.mp4
+*.mov
+*.png
+*.jpg
+*.jpeg
+*.pth
+*.onnx
+models/
+outputs/
+__pycache__/
